@@ -1,0 +1,16 @@
+{
+  "comparable_repos": [],
+  "launch_angle": "publish an initial leaderboard with methodology",
+  "one_day_mvp": "Policy file, command classifier, dry-run mode, audit log, and adapters for common agent CLIs.; small benchmark set, scorer, reproducible baseline report.",
+  "opportunity_score": 67.6,
+  "parent_idea": "Agent Permit",
+  "promise": "A local policy layer that blocks or requires approval for risky agent actions across shell, git, network, and file writes. Packaged as a benchmark so users can adopt it quickly.",
+  "publish_gate": "must include held-out tasks and anti-overfitting notes",
+  "rank": 8,
+  "repo_shape": "Benchmark",
+  "slug": "agent-permit-benchmark",
+  "theme": "Agent permissioning and action guardrails",
+  "title": "Agent Permit Benchmark",
+  "validation_query": "AI agent sandbox permissions",
+  "why_now": "Knowledge-only security skills are trending, but teams still lack practical guardrails for agents taking real actions."
+}
